@@ -9,6 +9,6 @@ An AI-powered **Legal Chatbot** designed to answer questions from the **Constitu
 
 ## Installation
 ```bash
-git clone https://github.com/<your-username>/nyay-bot.git
+git clone https://github.com/singhhimanshu2901/nyay-bot.git
 cd nyay-bot
 pip install -r requirements.txt
